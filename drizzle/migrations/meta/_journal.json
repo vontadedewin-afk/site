@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797487511642,
+      "tag": "0000_ecco_initial_schema",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797487607864,
+      "tag": "0001_media_storage_policies",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1797627305556,
+      "tag": "0002_restrict_site_settings_read_scope",
+      "breakpoints": true
+    }
+  ]
+}
